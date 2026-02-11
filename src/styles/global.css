@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: 'Poppins', sans-serif;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* الوضع الليلي */
+.dark-mode {
+  min-height: 100vh;
+  background-color: #1D2130; /* خلفية داكنة */
+  color: #ffffff; /* لون النص الافتراضي */
+}
+
+/* جميع النصوص داخل dark-mode تصبح أبيض */
+.dark-mode p,
+.dark-mode span,
+.dark-mode h1,
+.dark-mode h2,
+.dark-mode h3,
+.dark-mode h4,
+.dark-mode h5,
+.dark-mode h6,
+.dark-mode a,
+.dark-mode li,
+.dark-mode label,
+.dark-mode button,
+.dark-mode strong {
+  color: #ffffff !important;
+}
+
+/* الروابط داخل dark-mode */
+.dark-mode a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+/* الأزرار داخل dark-mode */
+.dark-mode button {
+  color: #ffffff;
+  border: none;
+}
+
+/* للحفاظ على transition سلسة للنصوص */
+body, html, .dark-mode * {
+  transition: color 0.3s, background-color 0.3s;
+}

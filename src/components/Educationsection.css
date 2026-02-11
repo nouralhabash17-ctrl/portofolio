@@ -1,0 +1,130 @@
+.education-section {
+  position: relative;
+  padding: 80px 0;
+  overflow: hidden;
+}
+
+/* ====== العنوان ====== */
+.education-header {
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+.education-header span {
+  color: #0C96E2;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.education-header h2 {
+  font-size: 40px;
+  font-weight: 700;
+  margin-top: 10px;
+}
+
+/* ====== المحتوى ====== */
+.education-content {
+  display: flex;
+  justify-content: center;
+  margin: auto;
+  gap: 400px;
+  position: relative;
+}
+
+/* العمود */
+.education-column {
+  position: relative;
+  width: 320px;
+}
+
+/* صورة الخط */
+.timeline-line {
+  position: absolute;
+  top: 0;
+  left: -40px;
+}
+
+/* العنصر */
+.education-item {
+  margin-top: 5px;
+  margin-bottom: 50px;
+}
+
+.education-item h3 {
+  font-size: 25px;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+.education-item p {
+  font-size: 14px;
+  color: #98A2B3;
+  line-height: 1.5;
+  letter-spacing: -1.5%;
+}
+
+/* ====== المربعات ====== */
+.square {
+  position: absolute;
+  z-index: 1;
+}
+
+.left-square {
+  top: 20px;
+  right: -1.5%;
+  left: auto;
+}
+
+.right-square {
+  bottom: -1.5%;
+  left: 2px;
+  right: auto;
+}
+
+/* ====== سهم لفوق ====== */
+.scroll-top {
+  position: absolute;
+  bottom: 40px;
+  right: 60px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.scroll-top img {
+  width: 45px;
+}
+
+/* ====== DARK MODE ====== */
+.dark-mode .education-section .scroll-top {
+  display: none;
+}
+
+/* ====== RESPONSIVE ====== */
+@media (max-width: 1024px) {
+  .education-content {
+    gap: 120px;
+  }
+}
+
+@media (max-width: 768px) {
+  .education-content {
+    flex-direction: column;
+    gap: 60px;
+    align-items: center;
+  }
+
+  .education-column {
+    width: 100%;
+    max-width: 320px;
+  }
+
+  .timeline-line {
+    left: -20px;
+  }
+
+  .scroll-top {
+    right: 20px;
+    bottom: 20px;
+  }
+}

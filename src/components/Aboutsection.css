@@ -1,0 +1,170 @@
+
+.aboutme {
+  padding: 120px 80px;
+  display: flex;
+  justify-content: center;
+}
+
+.aboutme-container {
+  display: flex;
+  gap: 120px;
+  max-width: 1200px;
+  width: 100%;
+  align-items: center;
+}
+
+/* ===== LEFT SIDE ===== */
+.aboutme-left {
+  width: 320px;
+  height: 320px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.orbit {
+  position: relative;
+  width: 360px;
+  height: 360px;
+  margin: auto;
+}
+
+/* ===== ICONS ===== */
+.orbit-icon {
+  position: absolute;
+  width: 44px;
+  height: 44px;
+  background: #fff;
+  border-radius: 50%;
+  padding: 6px;
+  z-index: 5;
+}
+/* icon positions */
+.html {
+  top: 30px;
+  right: 85px;
+}
+
+.css {
+top: 115px;
+  right: 10px;
+}
+
+.js {
+ bottom: 95px;
+  right: 40px;
+}
+
+.react {
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+
+.git {
+  top: 115px;
+  left: 20px;
+}
+
+/* ===== ORBIT IMAGES ===== */
+.orbit-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: 58% 42%;
+  pointer-events: none;
+
+}
+
+/* ترتيب الصور */
+.img-1 { width: 100%; height: 100%; }
+.img-2 { width: 86%; height: 86%; }
+.img-3 { width: 68%; height: 68%; }
+
+/* ===== RIGHT SIDE ===== */
+.aboutme-right {
+  flex: 1;
+}
+.aboutme-right h2 {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+.aboutme-right p {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 40px;
+  max-width: 480px;
+} 
+/* ===== SKILLS ===== */
+.aboutme-right {
+  flex: 1;
+}
+
+.aboutme-right h2 {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.aboutme-right p {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 40px;
+  max-width: 480px;
+}
+
+/* ===== SKILLS ===== */
+.skill {
+  margin-bottom: 30px;
+}
+
+.skill span {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 500;
+}
+
+.bar {
+  width: 100%;
+  height: 10px;
+  background: #e5e7eb;
+  border-radius: 6px;
+  overflow: visible; /* مهم لتظهر الدائرة والرقم */
+  position: relative;
+}
+
+.bar div {
+  height: 100%;
+  background: #0ea5e9;
+  border-radius: 6px;
+  position: relative;
+}
+
+.circle {
+  position: absolute;
+  top: 50%;
+  right: 0;
+  transform: translate(50%, -50%);
+  width: 20px;
+  height: 20px;
+  background: #0ea5e9;
+  border: 3px solid #fff;
+  border-radius: 50%;
+}
+
+.bubble {
+  position: absolute;
+  top: -28px;
+  right: 0;
+  transform: translateX(50%);
+  background: #0ea5e9;
+  color: #fff;
+  font-size: 12px;
+  padding: 3px 6px;
+  border-radius: 4px;
+  white-space: nowrap;
+}
